@@ -13,10 +13,6 @@ I'm also expanding my skills in **Cybersecurity**, focusing on web application s
 
 🌐 **Website:** [taradwebsite.vercel.app](https://taradwebsite.vercel.app)
 
-<a href="http://www.coffeete.ir/MohammadTaha">
-       <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" style="width:260px;" />
-</a>
-
 ###  What I Do
 I focus on Front-End development — turning ideas and designs into real, functional websites.
 I'm always working on strengthening my skills, especially in JavaScript, React, and building clean, efficient UI components with Tailwind CSS.
