@@ -11,6 +11,8 @@ you can count on me.
 
 I'm also expanding my skills in **Cybersecurity**, focusing on web application security, vulnerability awareness, networking fundamentals, and learning how secure systems are built and tested.
 
+🌐 **Website:** [taradwebsite.vercel.app](https://taradwebsite.vercel.app)
+
 <a href="http://www.coffeete.ir/MohammadTaha">
        <img src="http://www.coffeete.ir/images/buttons/lemonchiffon.png" style="width:260px;" />
 </a>
@@ -44,6 +46,9 @@ At the same time, I’m actively learning **Cybersecurity concepts for web appli
 
 ###  Contact Me
 <p align="left">
+  <a href="https://taradwebsite.vercel.app" target="_blank" style="margin-right: 10px;">
+    <img src="https://img.shields.io/badge/Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://t.me/MohammadTahaRad" target="_blank" style="margin-right: 10px;">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
@@ -54,7 +59,7 @@ At the same time, I’m actively learning **Cybersecurity concepts for web appli
 
 <p align="left" style="margin-top: 5px;">
   <span style="font-size: 1rem; font-weight: bold;">
-    Email: <a href="mailto:Programming328@gmail.com">seyedmohammadtaharad@gmail.com</a>
+    Email: <a href="mailto:seyedmohammadtaharad@gmail.com">seyedmohammadtaharad@gmail.com</a>
   </span>
 </p>
 
