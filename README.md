@@ -9,14 +9,11 @@ I'm deeply passionate about big projects and big experiences — challenges moti
 If you're looking for someone responsible, committed, and ready to take ownership of tasks,
 you can count on me.
 
-I'm also expanding my skills in **Cybersecurity**, focusing on web application security, vulnerability awareness, networking fundamentals, and learning how secure systems are built and tested.
-
 🌐 **Website:** [taradwebsite.vercel.app](https://taradwebsite.vercel.app)
 
 ###  What I Do
 I focus on Front-End development — turning ideas and designs into real, functional websites.
 I'm always working on strengthening my skills, especially in JavaScript, React, and building clean, efficient UI components with Tailwind CSS.
-At the same time, I’m actively learning **Cybersecurity concepts for web applications**, including how to identify common vulnerabilities and build more secure front-end systems.
 
 ---
 
@@ -24,19 +21,6 @@ At the same time, I’m actively learning **Cybersecurity concepts for web appli
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,git,github,vscode,linux,figma" />
 </p>
-
----
-
-###  Cybersecurity Focus
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash" />
-</p>
-
-- Web Security Basics  
-- OWASP Top 10 Awareness  
-- Networking Fundamentals  
-- Secure Coding Practices  
-- Bug Bounty Learning Path  
 
 ---
 
