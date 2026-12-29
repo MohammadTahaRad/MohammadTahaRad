@@ -19,8 +19,35 @@ I'm always working on strengthening my skills, especially in JavaScript, React, 
 
 ###  My Skills
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,git,github,vscode,linux,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,git,github,vscode,figma,vite,npm,vercel,linux" />
 </p>
+
+**Core Front-End**
+- HTML5 semantic markup & CSS3 (Flexbox, Grid, animations, transitions)
+- JavaScript (ES6+) & TypeScript
+- React & Next.js (App Router, SSR/SSG, routing, data fetching)
+- Tailwind CSS & responsive, mobile-first design
+- Redux state management
+
+**UI / UX**
+- Clean, modern UI components & design systems
+- Figma to code, pixel-perfect layouts
+- Motion & micro-interactions
+- Persian RTL interfaces & typography
+- Accessibility (semantic HTML, keyboard navigation, contrast)
+- Dark mode, loading/empty/error states
+
+**Front-End Engineering**
+- REST API integration & form handling/validation
+- Performance optimization & Core Web Vitals
+- SEO basics for Next.js (metadata, Open Graph)
+- Component architecture & reusable hooks
+- Browser APIs & Chrome extension development (Manifest V3)
+
+**Tools & Workflow**
+- Git & GitHub, VS Code
+- Vite, npm, Vercel deployment
+- Node.js basics
 
 ---
 
